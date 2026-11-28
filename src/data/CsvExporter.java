@@ -20,7 +20,7 @@ public class CsvExporter {
         // 1. Escribir la fila de encabezados
         writer.println("Order_ID,Table_Number,Waiter_Name,Status,Items_Count,Total_Amount");
 
-        // 2. Recorrer todos los pedidos con un for tradicional
+        // 2. Recorrer todos los pedidos.
         ArrayList<Order> orders = restaurant.getOrders();
         for (int i = 0; i < orders.size(); i++) {
             Order current = orders.get(i);
