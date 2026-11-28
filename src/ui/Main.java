@@ -17,7 +17,7 @@ import domain.Restaurant;
 import domain.Table;
 import domain.Waiter;
 
-public class main {
+public class Main {
     static Restaurant restaurant;
     static PersistenceManager persistence = new PersistenceManager();
     static CsvExporter csvExporter = new CsvExporter();
