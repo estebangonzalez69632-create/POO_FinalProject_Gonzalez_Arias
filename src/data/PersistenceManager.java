@@ -9,6 +9,7 @@ import java.io.ObjectOutputStream;
 import domain.Restaurant;
 
 public class PersistenceManager {
+   
 
     // Guarda todo el objeto Restaurant en un archivo binario (.dat)
     public void saveRestaurant(Restaurant restaurant, String filePath) throws IOException {

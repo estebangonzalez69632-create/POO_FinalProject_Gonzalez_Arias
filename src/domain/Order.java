@@ -11,15 +11,13 @@ public class Order implements Serializable {
     private Waiter waiter;
 
 
-    public Order(int id, OrderStatus status, ArrayList<OrderItem> items) {
-       setId(id);
-        setTable(table);
-        setWaiter(waiter);
-        this.status = OrderStatus.OPEN;
-        this.items = new ArrayList<>();
-        this.table.occupy();
-        this.table.setActiveOrder(this);
-    }
+    public Order(int id, Table table, Waiter waiter) {
+    this.id = id;
+    this.table = table;
+    this.waiter = waiter;
+    this.status = OrderStatus.OPEN;
+    this.items = new ArrayList<OrderItem>();
+}
     public int getId() {
         return id;
     }
