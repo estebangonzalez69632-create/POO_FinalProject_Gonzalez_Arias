@@ -15,7 +15,7 @@ public class Order implements Serializable {
         setId(id);
         setTable(table);
         setWaiter(waiter);
-        setStatus(status);
+        setStatus(OrderStatus.OPEN);
         this.items = new ArrayList<OrderItem>();
 }
     public int getId() {
